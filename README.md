@@ -28,6 +28,16 @@ https://github.com/user-attachments/assets/643d1f95-01b8-4056-b9c9-1ce8acca30cf
 
 Materials, annotations, grading history, and follow-up questions are stored in your browser's IndexedDB database, `TutoTutoDB`. Clearing site data removes these records. AI grading requires an internet connection.
 
+## Solving problems across pages
+
+While writing an answer or a follow-up, choose **View problem** in the breadcrumbs. You can browse other pages and use **Back to answer** or **Back to question** to resume your work.
+
+1. From the worksheet's settings, open **Text index** and choose **Create index**. Indexing sends embedded PDF text to the AI and stores the text and index in your browser's `TutoTutoBookIndexDB`. You can pause and resume indexing. Images are not transcribed.
+2. Open the worksheet and enable text access under **PDF access**. Access starts off and expires when you close the worksheet. The last page in the selection sets the default limit. You can allow later pages and page images separately.
+3. During grading or a follow-up, the AI can search for missing information or request specific pages of text. Direct page requests work without an index. With your permission, the AI can then request an entire PDF page as an image, excluding notes and answers added in the app. Select a page number in the result to open that page.
+
+Each successful grading or follow-up counts once, even when the AI requests additional material.
+
 ## Repository structure
 
 This repository pins its dependencies as Git submodules and manages the frontend build and deployment.
