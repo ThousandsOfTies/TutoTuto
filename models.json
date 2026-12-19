@@ -1,6 +1,11 @@
 {
     "models": [
         {
+            "id": "gemini-helium",
+            "name": "Gemini Helium",
+            "description": "高速で効率的な推論モデル"
+        },
+        {
             "id": "gemini-4-hydrogen",
             "name": "Gemini 4 Hydrogen",
             "description": "Gemini 4世代の推論モデル（Flashとの比較用）"
