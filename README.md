@@ -36,7 +36,7 @@ If you selected a problem on a single page, A shows that page. If you had two pa
 
 Select part of a grading result to open the question sheet (B) full screen. Use the split button to scroll through the result in A while writing your question in B. If you select part of the teacher's reply to ask another question, A shows that reply.
 
-While writing an answer or a follow-up, choose **View problem** in the breadcrumbs. You can browse other pages and use **Back to answer** or **Back to question** to resume your work.
+Choose **View problem** in the breadcrumbs to open the PDF. Select the green ▶ on the marked area of the original page to resume your answer. To resume a follow-up, choose **Back to question** in the breadcrumbs.
 
 1. From the worksheet's settings, open **Text index** and choose **Create index**. Indexing sends embedded PDF text to the AI and stores the text and index in your browser's `TutoTutoBookIndexDB`. You can pause and resume indexing. Images are not transcribed.
 2. Open the worksheet and enable text access under **PDF access**. Access starts off and expires when you close the worksheet. The last page in the selection sets the default limit. You can allow later pages and page images separately.
