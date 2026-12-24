@@ -30,6 +30,10 @@ Materials, annotations, grading history, and follow-up questions are stored in y
 
 ## Solving problems across pages
 
+Selecting a problem opens the answer sheet (B) full screen with the entire selection. Use the split button at the top left to see the PDF (A) on the left and your answer on the right. Press it again to swap sides. The A/B button returns to the answer from split view and switches between the PDF and the answer in single view.
+
+If you selected a problem on a single page, A shows that page. If you had two pages open, A shows the page opposite the side where you released your finger or mouse, even when the selection spans both pages. Browsing in A leaves the original PDF view and the AI's PDF access permissions unchanged.
+
 While writing an answer or a follow-up, choose **View problem** in the breadcrumbs. You can browse other pages and use **Back to answer** or **Back to question** to resume your work.
 
 1. From the worksheet's settings, open **Text index** and choose **Create index**. Indexing sends embedded PDF text to the AI and stores the text and index in your browser's `TutoTutoBookIndexDB`. You can pause and resume indexing. Images are not transcribed.
